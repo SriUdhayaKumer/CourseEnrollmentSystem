@@ -1,0 +1,34 @@
+.students-container{
+  padding:40px;
+  background:#f5f7fb;
+  min-height:80vh;
+}
+
+.students-container h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.students-table{
+  width:90%;
+  margin:auto;
+  border-collapse:collapse;
+  background:white;
+  box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+.students-table th,
+.students-table td{
+  padding:12px;
+  border-bottom:1px solid #ddd;
+  text-align:center;
+}
+
+.students-table th{
+  background:#4f46e5;
+  color:white;
+}
+
+.students-table tr:hover{
+  background:#f1f5f9;
+}

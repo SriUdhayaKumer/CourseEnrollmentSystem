@@ -1,0 +1,69 @@
+.cutoff-calculator{
+  background:#ccc;
+  padding: 20px 10px;
+}
+
+.cutoff-card{
+  width:700px;
+  max-width:100%;
+  margin:auto;
+  display:flex;
+  background:white;
+  border-radius:10px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+.cutoff-left{
+  width:50%;
+  padding:20px;
+  text-align:center;
+  background:#271863;
+  color: #ccc;
+}
+
+.cutoff-left img{
+  width:150px;
+  margin-bottom:10px;
+  border-radius: 10px;
+}
+
+.cutoff-right{
+  width:50%;
+  padding:20px;
+}
+
+.cutoff-right input,
+.cutoff-right select{
+  width:100%;
+  padding:8px;
+  margin:6px 0;
+}
+
+.cutoff-right button{
+  width:100%;
+  padding:8px;
+  margin-top:8px;
+  background:#271863;
+  color:white;
+  border:none;
+  border-radius:5px;
+}
+
+
+
+@media (max-width:768px){
+
+  .cutoff-card{
+    flex-direction:column;
+  }
+
+  .cutoff-left,
+  .cutoff-right{
+    width:100%;
+  }
+
+  .cutoff-left{
+    padding:15px;
+  }
+
+}

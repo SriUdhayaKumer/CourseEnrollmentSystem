@@ -1,6 +1,6 @@
 import "../styles/Hero.css";
 import {Link} from 'react-router-dom'
-import heroImg from "../assets/Heros-images.avif";
+import hero from "../assets/Heros-images.avif";
 import Application  from "../pages/Application";
 export default function Hero() {
   return (
@@ -23,7 +23,7 @@ export default function Hero() {
       </div>
 
       <div className="hero-right">
-        <img src={heroImg} alt="Hero" />
+        <img src={hero} alt="Hero" />
       </div>
     </section>
   );

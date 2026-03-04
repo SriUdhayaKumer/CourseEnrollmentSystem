@@ -16,6 +16,7 @@ export default function Navbar() {
 
                 <li><Link to="/HomePage">Home</Link></li>
                 <li><Link to="/Courses">Courses</Link> </li>
+                <li><Link to="/ApplicationStatus">Application Status</Link></li>
               <li><Link to="/Aboutus">About Us</Link></li>
               <li><Link to="/Logout">Logout</Link></li>
             </ul>
